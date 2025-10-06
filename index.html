@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalPulse News Feed</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo" onclick="fetchNews('general')">📰 GlobalPulse</div>
+        <nav class="categories">
+            <a href="#" class="nav-item active" data-category="general">Home</a>
+            <a href="#" class="nav-item" data-category="technology">Technology</a>
+            <a href="#" class="nav-item" data-category="science">Science</a>
+            <a href="#" class="nav-item" data-category="business">Business</a>
+            <a href="#" class="nav-item" data-category="sports">Sports</a>
+            <a href="#" class="nav-item" data-category="health">Health</a>
+        </nav>
+        <div class="search-area">
+            <input type="text" id="search-input" placeholder="Search articles...">
+            <button id="search-btn" title="Search">🔍</button>
+            <button class="menu-toggle" aria-label="Toggle Navigation">☰</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="feature-banner" class="banner">
+            <h1>Stay Updated. Stay Ahead.</h1>
+            <p>Your daily source for the latest headlines across the globe.</p>
+        </section>
+
+        <section id="news-feed" class="news-grid">
+            </section>
+
+        <section id="article-detail" class="article-detail-view hidden">
+            <button id="back-to-home" class="back-btn">&larr; Back to News Feed</button>
+            
+            <h1 id="detail-title"></h1>
+            <img id="detail-image" src="" alt="Article Image" onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400?text=Image+Not+Available';">
+            
+            <p class="source-info">Source: <span id="detail-source"></span> | Published: <span id="detail-date"></span></p>
+            
+            <div id="detail-content" class="full-content"></div>
+            
+            <a id="detail-link" href="#" target="_blank" class="original-link">Read Original Article at Source</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 GlobalPulse News. Data powered by NewsAPI.</p>
+        <div class="social-links">
+            <a href="#" title="Twitter">🕊️</a>
+            <a href="#" title="Facebook">📘</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
